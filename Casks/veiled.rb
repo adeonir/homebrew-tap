@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "veiled" do
-  version "0.1.2"
-  sha256 "46f5be2a62dc6bb707580fb6753df8650b66644a52e2810db8f35fa79ee9312c"
+  version "0.1.3"
+  sha256 "ecf707272109e40e5dc95dd3f6bdc09c1d3e258eafc1ef9c52b25c44ddb51dc2"
 
   url "https://github.com/adeonir/veiled/releases/latest/download/Veiled.zip"
   name "Veiled"
