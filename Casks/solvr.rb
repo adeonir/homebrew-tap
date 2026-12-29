@@ -1,6 +1,8 @@
 cask "solvr" do
-  version "0.1.1"
-  sha256 "7f3a2b4a211661fed4df86cbf6f0af8e46ba890e7e53a5cedc3daec1825bfebc"
+  version "0.1.2"
+  sha256 "a4fc0f62a90e0a684f36de2b03ff38258a29b437c474726fa234020aee5817ee"
+
+  auto_updates true
 
   url "https://github.com/adeonir/solvr/releases/download/v#{version}/Solvr-#{version}.zip"
   name "Solvr"
