@@ -1,6 +1,6 @@
 cask "solvr" do
-  version "0.1.2"
-  sha256 "a4fc0f62a90e0a684f36de2b03ff38258a29b437c474726fa234020aee5817ee"
+  version "0.1.3"
+  sha256 "c2cbb387172c511cb9bfbf0c95a8714580a63217a9925af18be0825772917cad"
 
   auto_updates true
 
